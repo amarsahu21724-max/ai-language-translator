@@ -8,7 +8,7 @@ A simple Streamlit-based language translator that supports 100+ languages with:
 * 🔊 Text-to-Speech Playback
 * 🎨 Clean and Responsive UI
 
-#Live Demo
+# Live Demo
 Try the App: https://ai-language-translator-fxru4p6dixchmz8kwpoxu2.streamlit.app/
 
 ## Features
